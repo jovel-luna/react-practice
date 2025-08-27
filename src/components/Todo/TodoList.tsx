@@ -11,7 +11,7 @@ const TodoList = () => {
         <ul>
             {Todo.map((todo) => (
                 <li key={todo.id}>
-                    <span>{todo.text}</span> – <em>{todo.category}</em>{' '}
+                    <span>{todo.id}</span> - <span>{todo.text}</span> - <em>{todo.category}</em>{' '}
                     {todo.completed ? '✅' : '❌'}
                 </li>
             ))}

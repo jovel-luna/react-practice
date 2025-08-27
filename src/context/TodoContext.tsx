@@ -6,13 +6,13 @@ export const TodoListContext = createContext<TodoContextType | undefined>(undefi
 export const TodoListProvider = ({ children }: TodoListProviderProps) => {
     const [Todo, addTodo] = useState<Todo[]>([]);
 
-    const handleAddTodo = (TodoInput: string) => {
+    const handleAddTodo = (TodoInput: string, CategoryInput: string) => {
         if (TodoInput.trim() === '') return;
 
         const newTodo: Todo = {
             id: Date.now(),
             text: TodoInput,
-            category: 'N/A',
+            category: CategoryInput,
             completed: false
         };
 

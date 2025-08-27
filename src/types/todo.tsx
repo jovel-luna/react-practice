@@ -14,7 +14,7 @@ export type TodoListProps = {
 
 export type TodoContextType = {
     Todo: Todo[];
-    handleAddTodo: (input: string) => void;
+    handleAddTodo: (Todo: string, Category: string) => void;
 };
 
 export type TodoListProviderProps = {
